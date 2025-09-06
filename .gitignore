@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# macOS
+.DS_Store
+
+# PyCharm / IDE
+.idea/
+*.iml
+
+# Data
+data/movies.db   # si no quieres subir la base de datos local, descomenta esta línea
+
+# Logs, temporary files
+*.log
